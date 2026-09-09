@@ -1,0 +1,7 @@
+{
+  "module_id": "MOD-02",
+  "title": "Smart Hostel Automation Module 02",
+  "status": "Verified",
+  "telemetry_channel": "ch_02_active",
+  "sync_version": "1.0.0"
+}
